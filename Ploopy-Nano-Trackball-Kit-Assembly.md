@@ -59,10 +59,6 @@ The top should slide onto the base without any force required at all. You might 
 
 **TODO photo of screws applied to base**
 
-## Step X: Apply friction pads to base
-
-**TODO friction pads applied to base**
-
 ## Step X: Prepare bearing press jig
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fcHifwU-lceEx1MLBdimwCm6YiIihikVyH3o47rS98Kh0aqGivpEWOL1eh6f2ibLkXw1d3fMRY59Sdsr3q6CPVXu1lPp6L0VYicMQjhEkzmbeZhL7hxrkcK6QJq7s_bKvyd2hAVz7fV529o8yORZbG=s969-no?authuser=0)
 
