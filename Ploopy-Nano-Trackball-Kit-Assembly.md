@@ -8,7 +8,7 @@ Once you've verified that it all works, you're good to go flashing new firmware.
 
 ## Main Instructions
 
-**TODO photo of all parts in the kit**
+![all parts](https://lh3.googleusercontent.com/pw/ACtC-3e1tA_-XwgkFYcocu1OGC7yc5DByWqVRbnLhiXwn9D1KgY4e_MAGJQs7s7Q3tEbkwkXwzuafeByp0Bv-fIFCFBrmW_Jm2n3BPn-sgigpIcAQ6r1AGuOYazSXz7ctdIlELPgEhIhavKoFKPyTu3YFGWf=s801-no?authuser=0)
 
 In this section, you'll go over how to build a Trackball Nano from the official Ploopy Nano Trackball kit.
 
@@ -16,17 +16,13 @@ Note that some of these pictures were taken at different times, so they may show
 
 ## Step X: Get the necessary tools
 
-**TODO photo of all tools**
+![all tools](https://lh3.googleusercontent.com/pw/ACtC-3eKUqi_BjdcoJRlIiCtS0rxfiG9A3lCX8538aebNqQPccqBAioWTrmFEinRKAGVO0FNtpuwiR8vW0Ux6MPnLEe0OVpoppkdxLsX9M9iJcIh5tRhFcuQjpzP84skAn2yffFP1vID-sIKFg-YZX0lwRPI=s801-no?authuser=0)
 
-TODO: Phillips head screwdriver, not allen key
-
-- 2mm Allen key or screwdriver (comes with your kit)
+- A #1 Phillips head screwdriver (or similar; you're looking for a small-ish screwdriver here)
 - Soldering iron
 - Solder
 
 ## Step X: Remove support material from 3D-printed parts
-
-**TODO photo of top with support material**
 
 The top has support material that must be removed prior to use.
 
@@ -34,47 +30,58 @@ The top has support material that must be removed prior to use.
 
 Most of the time, it can be removed using nothing but your fingers. If you find a bit of support material is sticking, use a pair of pliers or tweezers to scrape it off. Be careful not to damage the parts as you remove the support material.
 
-**TODO create video removing support material**
-[Here's a video on removing support material.](**TODO**)
-
 ## Step X: Solder ADNS-5050 sensor to printed circuit board
 
-**TODO create video of ADNS-5050 being soldered**
+Before soldering:
+- **MAKE SURE THAT THE ADNS-5050 IS ORIENTED CORRECTLY BEFORE YOU SOLDER IT!** This is a really easy step to mess up, so *DOUBLE-CHECK IT!*
+- The sensor must be flat down as far as it can possibly slide into the holes before soldering. Don't let it "float" while you're soldering the first pin down.
 
-**MAKE SURE THAT THE ADNS-5050 IS ORIENTED CORRECTLY BEFORE YOU SOLDER IT!** This is a really easy step to mess up, so *DOUBLE-CHECK IT!*
+![sensor closeup](https://lh3.googleusercontent.com/pw/ACtC-3eV-_NGdHU6_lseNDwQNEYdhP2pU4dlLXr_nQP4qaUu9SjPPiekB60SaKgfqAfV1qd4cJXjlg3oHMhH0DLl_KtIObCiyTvOR4o70XgHdLoTIwW2XrDh-aepTa5W7z_p5OAv9XlZX_tcgoTvWy0VapQu=w1069-h801-no?authuser=0)
+
+Here's a close-up of the solder joints from the other side:
+
+![solder joints](https://lh3.googleusercontent.com/pw/ACtC-3fyP8khHxgCprY_iDtRBXbUFHCEVn-O9Rt_AkUWCw0s99O_dYZy_K77q1z32IcxJUwp-6R1M09cvJFps2CrS8zET4lkS5zCkwdmIiGrLg3KTRM07dJxlzu90BoxSBCbvomYfX6HKONyYS2mzCaT29sY=w1069-h801-no?authuser=0)
 
 ## Step X: Place aluminum tape into base
 
-**TODO photo of aluminum tape placed into base**
+![tape](https://lh3.googleusercontent.com/pw/ACtC-3d9UbLziBUMN5b6--u1oxXTqjtTK-M7ExZu-C9gDvX0KrOm4bzyQKhv2_-edGeQs4tsiYpPKo79292tXBzKABwMcl9gXUDaShzeAJ68laHpNikSrBsp2svlkgOZxUZzwL6IKDAyFVufOJhRtmJaq0C8=w1068-h801-no?authuser=0)
 
-Try your best to copy the placement of the tape as is shown in the photo.
+- Try your best to copy the placement of the tape as is shown in the photo.
+- When the tape is installed, it should align with the hole in the PCB (which is inserted in the next step).
 
 ## Step X: Place printed circuit board into base
 
-**TODO photo of PCB in base**
+![pcb in](https://lh3.googleusercontent.com/pw/ACtC-3dshk1gk0Dyz2dP-sEG64pFA-DsAkq3KohFVvVaXzFE6fRrlJboooj_id-OnXvu6YSU2vaLEM_bq8-t2VUCxwByOQ8OXIkYelZ5tk7VtG19Ii2C44UOBRppbnJINIQzq4CuSxACXNzfsIqgltLznmXN=w1069-h801-no?authuser=0)
 
 - Make sure that the printed circuit board is oriented correctly. Most of the electronics will be hidden when the board is inserted correctly.
 - The printed circuit board might require a tiny bit of force to push in.
 
 ## Step X: Place ADNS-5050 sensor optic into top
 
-**TODO photo of sensor optic placed down**
-
-TODO: top cavity must be flush
+![optic in](https://lh3.googleusercontent.com/pw/ACtC-3eCfWd2OZQQONA1EuymgqmCKyWGTqTXIqVZJYCCPyJgz72r3JglI7cKF5YgLA3it2jxLZGxGnkrOVmyj4pQ4OMSIAnrd9ig1wQQ2oJdfgpEwYeAafxPR0yIBMJUX-u7cW22N68-NcF1WMzZU1ovvYdj=w1069-h801-no?authuser=0)
 
 - It's done this way to make installation easier. Just trust us on this one.
+- Make sure that there is no support material left in the cavity of the top. The optic must sit completely flush with the cavity, or the top and bottom won't fit together correctly.
 - Make sure that the optic is oriented correctly. If it's not oriented correctly, the optic will bump into the sensor in the next step.
+
+Here's another image, to ensure correct alignment:
+
+![optic in again](https://lh3.googleusercontent.com/pw/ACtC-3egc3q0pcTpdC7qhOBYaeSSYWZpTllSL6f2A_rMe7CKZV_WJCXoYA9HY4Vl8ijiMqa_KszexoBRV_VB_X1UjCfjtaZqoArV6QM1BT4fDydodYUjyG7y08pswfEXP4_MH9tiSABuQJaC7-qsstItTP-w=w1069-h801-no?authuser=0)
 
 ## Step X: Place bottom onto top
 
-**TODO photo of top placed onto base**
+![bottom aligning with base](https://lh3.googleusercontent.com/pw/ACtC-3dZyt43pDuzRZSSwGW0V6896smutiN9MV0-6VJukmuqfsc3143atq9EFmDFMJOWl3b6b89Z5pB7mfLIBFXRowHnnhiIfBEfpBGRpCnc1Ez8ZZsOWyg__YAZnsFFJsfKhtYv_cPSTP_n91i446x_CElq=w1069-h801-no?authuser=0)
 
 - Hold the top upside-down, and place the bottom onto the top. The printed circuit board shouldn't slide out.
 - Only a tiny bit of force is necessary to put the two pieces together. If you have to press hard, something is very wrong. Take it apart and repeat the above steps, making sure things are oriented correctly.
 
+Here's another image when the two are placed together:
+
+![bottom on base](https://lh3.googleusercontent.com/pw/ACtC-3cU0OedBBziy0zBQqM236mKpxIHObV4U8KbhuJEgJTwZ1EL4Qrx95Ny5mMtq0mFyn1busc1-zzPGiu4yTWc_PG8bkTM5wOTFImFCUPrvK0khVb86juHvkL9eI66IB50mFvlT_y0aDrHy3__tgHlsGrk=w1068-h801-no?authuser=0)
+
 ## Step X: Screw top into base
 
-**TODO photo of screws applied to base**
+![screwing](https://lh3.googleusercontent.com/pw/ACtC-3ewBu8rowNXK_rxMqBxLUX0QbXe73diYdAD2yJ8uI7PCE05CjwJxpvKUV8ShonNK_q5DHCJp4jqrB3dC44TN2qeW2rkGANGoJazwwG15glKQ-I64BgS_CT0owBRtYC28G6_Gjq7ayPP30FFZ4JBW_Yo=w1069-h801-no?authuser=0)
 
 ## Step X: Prepare bearing press jig
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fcHifwU-lceEx1MLBdimwCm6YiIihikVyH3o47rS98Kh0aqGivpEWOL1eh6f2ibLkXw1d3fMRY59Sdsr3q6CPVXu1lPp6L0VYicMQjhEkzmbeZhL7hxrkcK6QJq7s_bKvyd2hAVz7fV529o8yORZbG=s969-no?authuser=0)
@@ -104,13 +111,22 @@ At the end, all of your bearings should look like this.
 - Ensure that the bearings are pressed all the way into the case. If the bearings aren't seated all the way, there's a good chance that the ball will become badly scratched.
 - Needle nose pliers or some similar tool can be used to ensure that the bearing is fully seated.
 
+## Step X: Prepare friction pads
+
+![enter image description here](https://lh3.googleusercontent.com/pw/ACtC-3fHDELelbJrve3gTVpQzzfYmr5COMbb11dyLMTf690fOHKHCqC1dajgOgGMrtpKiB1Gl6symLN2id2yOgBlRbxl7_f6jHW9EmBGifkBj6VrhldOFTfLAaeAS-lTpt7MwmF-NFdVyMnrVfMeOQ_-VZ5C=w1068-h801-no?authuser=0)
+
+Prepare the following components:
+
+- Trackball body
+- 4x friction pads
+
 ## Step X: Place friction pads on base
 
-**TODO photo of friction pads on base**
+![friction pads](https://lh3.googleusercontent.com/pw/ACtC-3eziZk9O8j8vag93XDSrY5OZXGc2pFEVUK70wDWIL3WEMPl_KW9-a0p6KlV2F9eUmJGPECi_iUXXrR-teHK3SjVzdf13kEGEax_xVHqq5IN79GolLeC4DE9IjrTO0QJSEuyyKo-s1AechC5ZA8laqTT=w1068-h801-no?authuser=0)
 
 ## Step X: Remove a bit of shine from the ball
 
-**TODO photo of ball being rubbed in hands**
+![rubbing ball](https://lh3.googleusercontent.com/pw/ACtC-3frmIPsen7qfeDoD6m-EnXQGOjiUJqeyGgMcVIoJXzCN2ZgIh-Xd4qyybv_wyCh2UF9OaaCMZx36sbO7LQCGQnI2aXD4F04sSNAWblfHTyBTBzSUqibdYfhPFRY-E3iWgL-WPMTttN6-B9m3G3ccsW4=w1069-h801-no?authuser=0)
 
 - If the ball is too shiny, the sensor isn't going to pick up a lot of the detail on the ball
 - Therefore, in order to make the Ploopy Nano function better, you'll have to remove a bit of the shine on the ball
@@ -118,7 +134,7 @@ At the end, all of your bearings should look like this.
 
 ## Step X: Insert the ball
 
-**TODO photo of ball in top**
+![ball in](https://lh3.googleusercontent.com/pw/ACtC-3cSRGbWcmTBrpjf9WhOfX23WHbdtEk0Ks-C4LxZX-JIs_dmyEkzb4tyLfW9QmYOvtCQaAntDOi8eFHZVn44DRZAudVwtLzHTiQefmdsommJyzbqCvGXiky1j6FFuQY84S9iMXQ1UzDsmpJcNzPaK634=w1068-h801-no?authuser=0)
 
 ## Step X: Verify that the Ploopy Nano Trackball is working correctly
 
