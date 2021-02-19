@@ -1,7 +1,7 @@
 # Buying boards from us
-Getting the Ploopy Nano Trackball boards made can be complex, and expensive, especially if you only need one set. [That's why we sell kits with everything you need to build a Ploopy Nano Trackball](https://www.ploopy.co/shop/trackball/2) **TODO fix this link**. Here's why that's great for you:
+Getting the Ploopy Nano Trackball boards made can be complex, and expensive, especially if you only need one set. [That's why we sell kits with everything you need to build a Ploopy Nano Trackball](https://www.ploopy.co/product/nano-trackball/11). Here's why that's great for you:
 
-**TODO photo of PCBs**
+![sensor closeup](https://lh3.googleusercontent.com/pw/ACtC-3eV-_NGdHU6_lseNDwQNEYdhP2pU4dlLXr_nQP4qaUu9SjPPiekB60SaKgfqAfV1qd4cJXjlg3oHMhH0DLl_KtIObCiyTvOR4o70XgHdLoTIwW2XrDh-aepTa5W7z_p5OAv9XlZX_tcgoTvWy0VapQu=w1069-h801-no?authuser=0)
 
 - You get a PCB with all components soldered
 - The firmware is already programmed on the microcontroller, so you won't have to program it
