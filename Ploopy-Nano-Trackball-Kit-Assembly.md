@@ -10,7 +10,7 @@ Once you've verified that it all works, you're good to go flashing new firmware.
 
 ![all parts](https://lh3.googleusercontent.com/pw/ACtC-3e1tA_-XwgkFYcocu1OGC7yc5DByWqVRbnLhiXwn9D1KgY4e_MAGJQs7s7Q3tEbkwkXwzuafeByp0Bv-fIFCFBrmW_Jm2n3BPn-sgigpIcAQ6r1AGuOYazSXz7ctdIlELPgEhIhavKoFKPyTu3YFGWf=s801-no?authuser=0)
 
-In this section, you'll go over how to build a Trackball Nano from the official Ploopy Nano Trackball kit.
+In this section, you'll go over how to build a Nano Trackball from the official Ploopy Nano Trackball kit.
 
 Note that some of these pictures were taken at different times, so they may show a bit of inconsistency in between steps.
 
