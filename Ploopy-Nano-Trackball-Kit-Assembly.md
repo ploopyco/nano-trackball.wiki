@@ -6,6 +6,12 @@ That means, finish building the trackball, plug it in, use the stock firmware fo
 
 Once you've verified that it all works, you're good to go flashing new firmware.
 
+# There's a video build guide available on YouTube!
+
+[Check it out here!](https://www.youtube.com/watch?v=ODTyWAPOmOY)
+
+[u/d4v3thund3r](https://www.reddit.com/user/d4v3thund3r/) released this wonderful build guide for the Nano. He goes into a lot of detail, showing a few nifty tricks for putting everything together successfully. It'll give you a great overview of the build process, so go and check it out!
+
 ## Main Instructions
 
 ![all parts](https://lh3.googleusercontent.com/pw/ACtC-3e1tA_-XwgkFYcocu1OGC7yc5DByWqVRbnLhiXwn9D1KgY4e_MAGJQs7s7Q3tEbkwkXwzuafeByp0Bv-fIFCFBrmW_Jm2n3BPn-sgigpIcAQ6r1AGuOYazSXz7ctdIlELPgEhIhavKoFKPyTu3YFGWf=s801-no?authuser=0)
